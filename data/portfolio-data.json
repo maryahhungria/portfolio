@@ -1,0 +1,46 @@
+{
+  "sobre": {
+    "nome": "",
+    "papel": "backend",
+    "resumo": "sou linda",
+    "habilidades": "css",
+    "links": "http://localhost:3000/"
+  },
+  "conteudos": [],
+  "dificuldades": [
+    {
+      "titulo": "",
+      "situacao": "Em aberto",
+      "problema": "",
+      "solucao": ""
+    }
+  ],
+  "autoavaliacao": [
+    {
+      "competencia": "HTML e CSS",
+      "nivel": 3,
+      "comentario": ""
+    },
+    {
+      "competencia": "JavaScript",
+      "nivel": 3,
+      "comentario": ""
+    },
+    {
+      "competencia": "Back-end e APIs",
+      "nivel": 3,
+      "comentario": ""
+    },
+    {
+      "competencia": "Banco de dados",
+      "nivel": 3,
+      "comentario": ""
+    },
+    {
+      "competencia": "Trabalho em equipe",
+      "nivel": 3,
+      "comentario": ""
+    }
+  ],
+  "reflexoes": []
+}
